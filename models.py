@@ -10,6 +10,7 @@ def make_xy(series, L, H):
     centred Y (same rows, H columns)."""
     starts = torch.arange(n_windows(series, L, H))
     x, y = get_windows(series, starts, L, H)          # (N, C, L), (N, C, H)
+    # AI-assisted (Claude): helped diagnose the OLS precision bug; see report appendix.
     x, y = x.double(), y.double()                     # float64 BEFORE centring (see fit_ols)
     m = x.mean(dim=-1, keepdim=True)                  # each window's own average
     x, y = x - m, y - m                               # instance normalisation
@@ -17,7 +18,7 @@ def make_xy(series, L, H):
     Y = y.reshape(-1, H).numpy()
     return X, Y
 
-
+# AI-assisted (Claude): float64 centring + rcond fix for the OLS precision bug; see report appendix.
 def fit_ols(series, L, H):
     """W = pseudo-inverse(X) @ Y, the least-squares solution."""
     X, Y = make_xy(series, L, H)
