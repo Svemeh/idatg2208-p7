@@ -1,0 +1,81 @@
+17:06:08  H=96 OLS        seed=None hp=None: test MSE 0.2698
+17:06:09  H=96 RRR        seed=None hp=36: test MSE 0.2686
+17:06:29  H=96 GD-linear  seed=2021 hp=0.0: test MSE 0.2734
+17:07:02  H=96 RootPurge  seed=2021 hp=0.125: test MSE 0.2723
+17:07:35  H=96 RootPurge  seed=2021 hp=0.25: test MSE 0.2712
+17:08:09  H=96 RootPurge  seed=2021 hp=0.5: test MSE 0.2697
+17:08:29  H=96 GD-linear  seed=2022 hp=0.0: test MSE 0.2738
+17:09:05  H=96 RootPurge  seed=2022 hp=0.125: test MSE 0.2717
+17:09:44  H=96 RootPurge  seed=2022 hp=0.25: test MSE 0.2706
+17:10:20  H=96 RootPurge  seed=2022 hp=0.5: test MSE 0.2737
+17:10:38  H=96 GD-linear  seed=2023 hp=0.0: test MSE 0.2746
+17:11:13  H=96 RootPurge  seed=2023 hp=0.125: test MSE 0.2714
+17:11:49  H=96 RootPurge  seed=2023 hp=0.25: test MSE 0.2703
+17:12:43  H=96 RootPurge  seed=2023 hp=0.5: test MSE 0.2687
+17:13:32  H=96 GD-linear  seed=2024 hp=0.0: test MSE 0.2728
+17:15:04  H=96 RootPurge  seed=2024 hp=0.125: test MSE 0.2714
+17:16:31  H=96 RootPurge  seed=2024 hp=0.25: test MSE 0.2704
+17:17:43  H=96 RootPurge  seed=2024 hp=0.5: test MSE 0.2694
+17:18:24  H=96 GD-linear  seed=2025 hp=0.0: test MSE 0.2741
+17:19:35  H=96 RootPurge  seed=2025 hp=0.125: test MSE 0.2745
+17:20:53  H=96 RootPurge  seed=2025 hp=0.25: test MSE 0.2735
+17:22:20  H=96 RootPurge  seed=2025 hp=0.5: test MSE 0.2706
+17:22:29  H=336 OLS        seed=None hp=None: test MSE 0.3538
+17:22:46  H=336 RRR        seed=None hp=36: test MSE 0.3521
+17:23:56  H=336 GD-linear  seed=2021 hp=0.0: test MSE 0.3629
+17:25:48  H=336 RootPurge  seed=2021 hp=0.125: test MSE 0.3607
+17:28:01  H=336 RootPurge  seed=2021 hp=0.25: test MSE 0.3591
+17:30:08  H=336 RootPurge  seed=2021 hp=0.5: test MSE 0.3592
+17:31:01  H=336 GD-linear  seed=2022 hp=0.0: test MSE 0.3603
+17:33:14  H=336 RootPurge  seed=2022 hp=0.125: test MSE 0.3601
+17:35:20  H=336 RootPurge  seed=2022 hp=0.25: test MSE 0.3616
+17:37:11  H=336 RootPurge  seed=2022 hp=0.5: test MSE 0.3635
+17:38:27  H=336 GD-linear  seed=2023 hp=0.0: test MSE 0.3650
+17:40:48  H=336 RootPurge  seed=2023 hp=0.125: test MSE 0.3614
+17:42:39  H=336 RootPurge  seed=2023 hp=0.25: test MSE 0.3626
+17:45:05  H=336 RootPurge  seed=2023 hp=0.5: test MSE 0.3599
+17:46:13  H=336 GD-linear  seed=2024 hp=0.0: test MSE 0.3592
+17:48:04  H=336 RootPurge  seed=2024 hp=0.125: test MSE 0.3614
+17:50:20  H=336 RootPurge  seed=2024 hp=0.25: test MSE 0.3624
+17:52:07  H=336 RootPurge  seed=2024 hp=0.5: test MSE 0.3638
+17:53:08  H=336 GD-linear  seed=2025 hp=0.0: test MSE 0.3616
+17:55:28  H=336 RootPurge  seed=2025 hp=0.125: test MSE 0.3657
+17:57:19  H=336 RootPurge  seed=2025 hp=0.25: test MSE 0.3589
+17:59:25  H=336 RootPurge  seed=2025 hp=0.5: test MSE 0.3606
+
+  H          method                       choice           MSE           MAE
+ 96             OLS                          NaN         0.270         0.334
+ 96             RRR                         36.0         0.269         0.333
+ 96 GD-linear (λ=0)                              0.274 ± 0.001 0.335 ± 0.000
+ 96      Root Purge        λ=0.5,0.5,0.5,0.5,0.5 0.270 ± 0.002 0.332 ± 0.001
+336             OLS                          NaN         0.354         0.395
+336             RRR                         36.0         0.352         0.393
+336 GD-linear (λ=0)                              0.362 ± 0.003 0.399 ± 0.002
+336      Root Purge λ=0.125,0.25,0.125,0.5,0.125 0.363 ± 0.003 0.398 ± 0.002
+figures saved in figs/
+18:01:10 ETTh2 96 OLS coverage 0.860 (nominal 0.9)
+18:01:11 ETTh2 96 RRR coverage 0.859 (nominal 0.9)
+18:01:11 ETTh2 96 Root Purge coverage 0.861 (nominal 0.9)
+18:03:15 ETTh2 336 OLS coverage 0.865 (nominal 0.9)
+18:03:15 ETTh2 336 RRR coverage 0.865 (nominal 0.9)
+18:03:16 ETTh2 336 Root Purge coverage 0.863 (nominal 0.9)
+
+   H      model  coverage  width  val_mse  test_mse
+ 96        OLS     0.860  1.338    0.209     0.270
+ 96        RRR     0.859  1.332    0.207     0.269
+ 96 Root Purge     0.861  1.321    0.203     0.270
+336        OLS     0.865  1.785    0.372     0.354
+336        RRR     0.865  1.781    0.370     0.352
+336 Root Purge     0.863  1.778    0.369     0.359
+
+              coverage                      mse                  
+model             OLS    RRR Root Purge    OLS    RRR Root Purge
+H   quartile                                                    
+96  1           0.940  0.940      0.938  0.080  0.079      0.083
+    2           0.901  0.900      0.899  0.144  0.143      0.146
+    3           0.866  0.865      0.864  0.235  0.234      0.239
+    4           0.734  0.733      0.741  0.619  0.618      0.611
+336 1           0.920  0.920      0.918  0.181  0.179      0.184
+    2           0.890  0.890      0.887  0.238  0.236      0.245
+    3           0.854  0.853      0.852  0.331  0.329      0.338
+    4           0.796  0.796      0.795  0.666  0.664      0.670

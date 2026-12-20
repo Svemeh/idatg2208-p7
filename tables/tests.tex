@@ -1,0 +1,27 @@
+\begin{table}[h]
+\centering
+\small
+\caption{Paired comparisons. ``Wins'': pairs in which the first method has the lower test MSE; few wins with a small $p$ means the \emph{second} method is significantly better. $p$: Holm-corrected paired $t$-test over seeds (E: 5 seeds $\times$ 2 horizons; B: 5 seeds $\times$ 5 settings). Bootstrap: mean MSE difference at $H=96$ with 95\% block-bootstrap interval over test windows (negative = first method better).}
+\label{tab:tests}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{ETTh1} & \multicolumn{2}{c}{ETTh2} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Comparison & wins & $p$ & wins & $p$ \\
+\midrule
+Root Purge vs GD-linear (E) & 10/10 & .004 & 7/10 & 1.0 \\
+Root Purge vs OLS (B) & 24/25 & $<$.001 & 8/25 & 1.0 \\
+Root Purge vs Ridge (B) & 19/25 & .109 & 5/25 & .024 \\
+Linear + early stop vs OLS (B) & 0/25 & $<$.001 & 5/25 & $<$.001 \\
+1D CNN vs Root Purge (B) & 0/25 & $<$.001 & 0/25 & $<$.001 \\
+Avg(Root Purge, CNN) vs Root Purge (B) & 10/25 & 1.0 & 6/25 & .019 \\
+Avg(Linear+ES, CNN) vs Linear+ES (B) & 21/25 & $<$.001 & 9/25 & .957 \\
+\midrule
+& \multicolumn{2}{c}{bootstrap $\Delta$ [95\% CI]} & \multicolumn{2}{c}{bootstrap $\Delta$ [95\% CI]} \\
+Root Purge vs OLS & \multicolumn{2}{c}{$-$.013 [$-$.023, $-$.005]} & \multicolumn{2}{c}{$-$.000 [$-$.005, +.006]} \\
+Root Purge vs Ridge & \multicolumn{2}{c}{$-$.011 [$-$.021, $-$.004]} & \multicolumn{2}{c}{+.003 [$-$.001, +.009]} \\
+Ridge vs OLS & \multicolumn{2}{c}{$-$.001 [$-$.002, $-$.001]} & \multicolumn{2}{c}{$-$.003 [$-$.005, $-$.002]} \\
+RRR vs OLS & \multicolumn{2}{c}{$-$.008 [$-$.015, $-$.002]} & \multicolumn{2}{c}{$-$.001 [$-$.002, $-$.001]} \\
+\bottomrule
+\end{tabular}
+\end{table}

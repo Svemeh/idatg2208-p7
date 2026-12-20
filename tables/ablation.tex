@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering
+\small
+\caption{Root Purge ablations at $H=96$: test MSE (mean $\pm$ 95\% CI over 5 seeds), change from the full method, and Holm-corrected paired $t$-test $p$-value against the full method.}
+\label{tab:ablation}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{ETTh1} & \multicolumn{3}{c}{ETTh2} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Variant & MSE & $\Delta$ & $p$ & MSE & $\Delta$ & $p$ \\
+\midrule
+Full Root Purge & .3623$\pm$.0010 & -- & -- & .2704$\pm$.0024 & -- & -- \\
+No $L/H$ scaling of $\lambda$ & .3748$\pm$.0011 & +.0125 & $<$.001 & .2731$\pm$.0015 & +.0026 & .835 \\
+Residual not detached & .3630$\pm$.0012 & +.0007 & .657 & .2708$\pm$.0024 & +.0003 & 1.0 \\
+Random noise instead of residual & .3691$\pm$.0009 & +.0067 & .004 & .2714$\pm$.0017 & +.0010 & 1.0 \\
+No instance normalisation & .3682$\pm$.0045 & +.0059 & .176 & .2860$\pm$.0098 & +.0155 & .229 \\
+\bottomrule
+\end{tabular}
+\end{table}

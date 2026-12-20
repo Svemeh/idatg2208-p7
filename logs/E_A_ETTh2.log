@@ -1,0 +1,187 @@
+20:23:18  H=96 OLS        seed=None hp=None: test MSE 0.2698
+20:23:19  H=96 RRR        seed=None hp=36: test MSE 0.2686
+20:23:39  H=96 GD-linear  seed=2021 hp=0.0: test MSE 0.2734
+20:24:21  H=96 RootPurge  seed=2021 hp=0.125: test MSE 0.2723
+20:25:10  H=96 RootPurge  seed=2021 hp=0.25: test MSE 0.2712
+20:25:55  H=96 RootPurge  seed=2021 hp=0.5: test MSE 0.2697
+20:26:43  H=96 RootPurge  seed=2021 hp=1.0: test MSE 0.2682
+20:27:29  H=96 RootPurge  seed=2021 hp=2.0: test MSE 0.2691
+20:28:18  H=96 RootPurge  seed=2021 hp=4.0: test MSE 0.2690
+20:28:44  H=96 GD-linear  seed=2022 hp=0.0: test MSE 0.2738
+20:29:30  H=96 RootPurge  seed=2022 hp=0.125: test MSE 0.2717
+20:30:19  H=96 RootPurge  seed=2022 hp=0.25: test MSE 0.2706
+20:31:11  H=96 RootPurge  seed=2022 hp=0.5: test MSE 0.2737
+20:32:03  H=96 RootPurge  seed=2022 hp=1.0: test MSE 0.2721
+20:32:56  H=96 RootPurge  seed=2022 hp=2.0: test MSE 0.2702
+20:33:51  H=96 RootPurge  seed=2022 hp=4.0: test MSE 0.2705
+20:34:22  H=96 GD-linear  seed=2023 hp=0.0: test MSE 0.2746
+20:35:15  H=96 RootPurge  seed=2023 hp=0.125: test MSE 0.2714
+20:36:07  H=96 RootPurge  seed=2023 hp=0.25: test MSE 0.2703
+20:37:11  H=96 RootPurge  seed=2023 hp=0.5: test MSE 0.2687
+20:38:14  H=96 RootPurge  seed=2023 hp=1.0: test MSE 0.2685
+20:39:11  H=96 RootPurge  seed=2023 hp=2.0: test MSE 0.2688
+20:40:06  H=96 RootPurge  seed=2023 hp=4.0: test MSE 0.2693
+20:40:42  H=96 GD-linear  seed=2024 hp=0.0: test MSE 0.2728
+20:41:43  H=96 RootPurge  seed=2024 hp=0.125: test MSE 0.2714
+20:42:42  H=96 RootPurge  seed=2024 hp=0.25: test MSE 0.2704
+20:43:43  H=96 RootPurge  seed=2024 hp=0.5: test MSE 0.2694
+20:44:33  H=96 RootPurge  seed=2024 hp=1.0: test MSE 0.2681
+20:45:18  H=96 RootPurge  seed=2024 hp=2.0: test MSE 0.2674
+20:46:10  H=96 RootPurge  seed=2024 hp=4.0: test MSE 0.2711
+20:46:39  H=96 GD-linear  seed=2025 hp=0.0: test MSE 0.2741
+20:47:31  H=96 RootPurge  seed=2025 hp=0.125: test MSE 0.2745
+20:48:19  H=96 RootPurge  seed=2025 hp=0.25: test MSE 0.2735
+20:49:05  H=96 RootPurge  seed=2025 hp=0.5: test MSE 0.2706
+20:49:50  H=96 RootPurge  seed=2025 hp=1.0: test MSE 0.2687
+20:50:33  H=96 RootPurge  seed=2025 hp=2.0: test MSE 0.2690
+20:51:15  H=96 RootPurge  seed=2025 hp=4.0: test MSE 0.2705
+20:51:20  H=336 OLS        seed=None hp=None: test MSE 0.3538
+20:51:28  H=336 RRR        seed=None hp=36: test MSE 0.3521
+20:52:05  H=336 GD-linear  seed=2021 hp=0.0: test MSE 0.3629
+20:53:10  H=336 RootPurge  seed=2021 hp=0.125: test MSE 0.3607
+20:54:13  H=336 RootPurge  seed=2021 hp=0.25: test MSE 0.3591
+20:55:15  H=336 RootPurge  seed=2021 hp=0.5: test MSE 0.3592
+20:56:18  H=336 RootPurge  seed=2021 hp=1.0: test MSE 0.3628
+20:57:21  H=336 RootPurge  seed=2021 hp=2.0: test MSE 0.3609
+20:58:23  H=336 RootPurge  seed=2021 hp=4.0: test MSE 0.3697
+20:58:59  H=336 GD-linear  seed=2022 hp=0.0: test MSE 0.3603
+21:00:01  H=336 RootPurge  seed=2022 hp=0.125: test MSE 0.3601
+21:01:03  H=336 RootPurge  seed=2022 hp=0.25: test MSE 0.3616
+21:02:05  H=336 RootPurge  seed=2022 hp=0.5: test MSE 0.3635
+21:03:08  H=336 RootPurge  seed=2022 hp=1.0: test MSE 0.3662
+21:04:10  H=336 RootPurge  seed=2022 hp=2.0: test MSE 0.3675
+21:05:12  H=336 RootPurge  seed=2022 hp=4.0: test MSE 0.3694
+21:05:47  H=336 GD-linear  seed=2023 hp=0.0: test MSE 0.3650
+21:06:49  H=336 RootPurge  seed=2023 hp=0.125: test MSE 0.3614
+21:07:51  H=336 RootPurge  seed=2023 hp=0.25: test MSE 0.3626
+21:08:53  H=336 RootPurge  seed=2023 hp=0.5: test MSE 0.3599
+21:09:56  H=336 RootPurge  seed=2023 hp=1.0: test MSE 0.3619
+21:10:59  H=336 RootPurge  seed=2023 hp=2.0: test MSE 0.3636
+21:12:01  H=336 RootPurge  seed=2023 hp=4.0: test MSE 0.3685
+21:12:37  H=336 GD-linear  seed=2024 hp=0.0: test MSE 0.3592
+21:13:31  H=336 RootPurge  seed=2024 hp=0.125: test MSE 0.3614
+21:14:24  H=336 RootPurge  seed=2024 hp=0.25: test MSE 0.3624
+21:15:23  H=336 RootPurge  seed=2024 hp=0.5: test MSE 0.3638
+21:16:21  H=336 RootPurge  seed=2024 hp=1.0: test MSE 0.3641
+21:17:19  H=336 RootPurge  seed=2024 hp=2.0: test MSE 0.3682
+21:18:21  H=336 RootPurge  seed=2024 hp=4.0: test MSE 0.3712
+21:18:56  H=336 GD-linear  seed=2025 hp=0.0: test MSE 0.3616
+21:19:58  H=336 RootPurge  seed=2025 hp=0.125: test MSE 0.3657
+21:21:01  H=336 RootPurge  seed=2025 hp=0.25: test MSE 0.3589
+21:22:04  H=336 RootPurge  seed=2025 hp=0.5: test MSE 0.3606
+21:23:07  H=336 RootPurge  seed=2025 hp=1.0: test MSE 0.3641
+21:24:09  H=336 RootPurge  seed=2025 hp=2.0: test MSE 0.3676
+21:25:09  H=336 RootPurge  seed=2025 hp=4.0: test MSE 0.3685
+
+  H                  method                       choice           MSE           MAE
+ 96                     OLS                          NaN         0.270         0.334
+ 96                     RRR                         36.0         0.269         0.333
+ 96         GD-linear (λ=0)                              0.274 ± 0.001 0.335 ± 0.000
+ 96 Root Purge (paper grid)        λ=0.5,0.5,0.5,0.5,0.5 0.270 ± 0.002 0.332 ± 0.001
+ 96  Root Purge (wide grid)          λ=0.5,1,0.5,0.5,0.5 0.270 ± 0.002 0.331 ± 0.001
+336                     OLS                          NaN         0.354         0.395
+336                     RRR                         36.0         0.352         0.393
+336         GD-linear (λ=0)                              0.362 ± 0.003 0.399 ± 0.002
+336 Root Purge (paper grid) λ=0.125,0.25,0.125,0.5,0.125 0.363 ± 0.003 0.398 ± 0.002
+336  Root Purge (wide grid) λ=0.125,0.25,0.125,0.5,0.125 0.363 ± 0.003 0.398 ± 0.002
+figures saved in figs/
+21:25:57 ETTh2 full Root Purge              seed=2021  test MSE 0.2697
+21:26:36 ETTh2 full Root Purge              seed=2022  test MSE 0.2737
+21:27:16 ETTh2 full Root Purge              seed=2023  test MSE 0.2687
+21:27:55 ETTh2 full Root Purge              seed=2024  test MSE 0.2694
+21:28:34 ETTh2 full Root Purge              seed=2025  test MSE 0.2706
+21:29:13 ETTh2 no L/H scaling of lambda     seed=2021  test MSE 0.2730
+21:29:52 ETTh2 no L/H scaling of lambda     seed=2022  test MSE 0.2723
+21:30:31 ETTh2 no L/H scaling of lambda     seed=2023  test MSE 0.2729
+21:31:10 ETTh2 no L/H scaling of lambda     seed=2024  test MSE 0.2720
+21:31:49 ETTh2 no L/H scaling of lambda     seed=2025  test MSE 0.2751
+21:32:38 ETTh2 residual not detached        seed=2021  test MSE 0.2698
+21:33:27 ETTh2 residual not detached        seed=2022  test MSE 0.2735
+21:34:16 ETTh2 residual not detached        seed=2023  test MSE 0.2689
+21:35:04 ETTh2 residual not detached        seed=2024  test MSE 0.2695
+21:35:52 ETTh2 residual not detached        seed=2025  test MSE 0.2722
+21:36:40 ETTh2 random noise, not residual   seed=2021  test MSE 0.2719
+21:37:29 ETTh2 random noise, not residual   seed=2022  test MSE 0.2698
+21:38:18 ETTh2 random noise, not residual   seed=2023  test MSE 0.2734
+21:39:07 ETTh2 random noise, not residual   seed=2024  test MSE 0.2717
+21:39:55 ETTh2 random noise, not residual   seed=2025  test MSE 0.2703
+21:40:24 ETTh2 no instance normalisation    seed=2021  test MSE 0.2974
+21:40:43 ETTh2 no instance normalisation    seed=2022  test MSE 0.2838
+21:41:02 ETTh2 no instance normalisation    seed=2023  test MSE 0.2764
+21:41:22 ETTh2 no instance normalisation    seed=2024  test MSE 0.2826
+21:41:41 ETTh2 no instance normalisation    seed=2025  test MSE 0.2897
+
+ABLATIONS (H=96, test MSE, mean ± 95% CI over 5 seeds)
+                              mean      ci
+variant                                   
+full Root Purge             0.2704  0.0024
+no L/H scaling of lambda    0.2731  0.0015
+residual not detached       0.2708  0.0024
+random noise, not residual  0.2714  0.0017
+no instance normalisation   0.2860  0.0098
+
+PAIRED TESTS (negative mean_diff = first method better)
+           group                                 comparison  n_pairs  mean_diff  a_better_in    t_p  wilcoxon_p  t_p_holm  wilcoxon_p_holm
+         E, H=96                    Root Purge vs GD-linear        5    -0.0036            5 0.0058      0.0625    0.1219           1.0000
+        E, H=336                    Root Purge vs GD-linear        5     0.0008            2 0.6472      0.6250    1.0000           1.0000
+E, both horizons                    Root Purge vs GD-linear       10    -0.0014            7 0.2428      0.3750    1.0000           1.0000
+     B, 25% data                        Root Purge vs Ridge        5    -0.0018            5 0.0129      0.0625    0.2321           1.0000
+B, default H=336                        Root Purge vs Ridge        5     0.0105            0 0.0004      0.0625    0.0125           1.0000
+ B, default H=96                        Root Purge vs Ridge        5     0.0041            0 0.0092      0.0625    0.1838           1.0000
+    B, noise 0.5                        Root Purge vs Ridge        5     0.0016            0 0.0166      0.0625    0.2652           1.0000
+    B, noise 1.0                        Root Purge vs Ridge        5     0.0021            0 0.0030      0.0625    0.0695           1.0000
+ B, all settings                        Root Purge vs Ridge       25     0.0033            5 0.0009      0.0005    0.0238           0.0255
+     B, 25% data                          Root Purge vs OLS        5    -0.0095            5 0.0000      0.0625    0.0010           1.0000
+B, default H=336                          Root Purge vs OLS        5     0.0076            0 0.0013      0.0625    0.0325           1.0000
+ B, default H=96                          Root Purge vs OLS        5     0.0007            3 0.4801      1.0000    1.0000           1.0000
+    B, noise 0.5                          Root Purge vs OLS        5     0.0016            0 0.0166      0.0625    0.2652           1.0000
+    B, noise 1.0                          Root Purge vs OLS        5     0.0021            0 0.0030      0.0625    0.0695           1.0000
+ B, all settings                          Root Purge vs OLS       25     0.0005            8 0.6667      0.2200    1.0000           1.0000
+     B, 25% data                               Ridge vs OLS        5    -0.0077            5    NaN      0.0625       NaN           1.0000
+B, default H=336                               Ridge vs OLS        5    -0.0029            5    NaN      0.0625       NaN           1.0000
+ B, default H=96                               Ridge vs OLS        5    -0.0034            5    NaN      0.0625       NaN           1.0000
+    B, noise 0.5                               Ridge vs OLS        5     0.0000            0 0.0007      0.0625    0.0200           1.0000
+    B, noise 1.0                               Ridge vs OLS        5     0.0000            0 0.0000      0.0625    0.0001           1.0000
+ B, all settings                               Ridge vs OLS       25    -0.0028           15 0.0001      0.0037    0.0024           0.1857
+     B, 25% data                 Linear + early stop vs OLS        5    -0.0021            5 0.0307      0.0625    0.4302           1.0000
+B, default H=336                 Linear + early stop vs OLS        5     0.0089            0 0.0007      0.0625    0.0200           1.0000
+ B, default H=96                 Linear + early stop vs OLS        5     0.0070            0 0.0022      0.0625    0.0527           1.0000
+    B, noise 0.5                 Linear + early stop vs OLS        5     0.0062            0 0.0001      0.0625    0.0049           1.0000
+    B, noise 1.0                 Linear + early stop vs OLS        5     0.0057            0 0.0000      0.0625    0.0015           1.0000
+ B, all settings                 Linear + early stop vs OLS       25     0.0051            5 0.0000      0.0000    0.0001           0.0004
+     B, 25% data                       1D CNN vs Root Purge        5     0.0239            0 0.0006      0.0625    0.0186           1.0000
+B, default H=336                       1D CNN vs Root Purge        5     0.0247            0 0.0000      0.0625    0.0013           1.0000
+ B, default H=96                       1D CNN vs Root Purge        5     0.0276            0 0.0001      0.0625    0.0025           1.0000
+    B, noise 0.5                       1D CNN vs Root Purge        5     0.0337            0 0.0000      0.0625    0.0005           1.0000
+    B, noise 1.0                       1D CNN vs Root Purge        5     0.0382            0 0.0000      0.0625    0.0002           1.0000
+ B, all settings                       1D CNN vs Root Purge       25     0.0296            0 0.0000      0.0000    0.0000           0.0000
+     B, 25% data         Avg(Root Purge, CNN) vs Root Purge        5    -0.0029            4 0.0642      0.1250    0.8351           1.0000
+B, default H=336         Avg(Root Purge, CNN) vs Root Purge        5     0.0006            2 0.6040      0.6250    1.0000           1.0000
+ B, default H=96         Avg(Root Purge, CNN) vs Root Purge        5     0.0038            0 0.0009      0.0625    0.0238           1.0000
+    B, noise 0.5         Avg(Root Purge, CNN) vs Root Purge        5     0.0097            0 0.0001      0.0625    0.0036           1.0000
+    B, noise 1.0         Avg(Root Purge, CNN) vs Root Purge        5     0.0127            0 0.0000      0.0625    0.0008           1.0000
+ B, all settings         Avg(Root Purge, CNN) vs Root Purge       25     0.0048            6 0.0006      0.0016    0.0186           0.0829
+     B, 25% data                   Avg(Ridge, CNN) vs Ridge        5    -0.0004            3 0.7568      1.0000    1.0000           1.0000
+B, default H=336                   Avg(Ridge, CNN) vs Ridge        5     0.0084            0 0.0004      0.0625    0.0125           1.0000
+ B, default H=96                   Avg(Ridge, CNN) vs Ridge        5     0.0080            0 0.0002      0.0625    0.0077           1.0000
+    B, noise 0.5                   Avg(Ridge, CNN) vs Ridge        5     0.0106            0 0.0000      0.0625    0.0010           1.0000
+    B, noise 1.0                   Avg(Ridge, CNN) vs Ridge        5     0.0138            0 0.0000      0.0625    0.0002           1.0000
+ B, all settings                   Avg(Ridge, CNN) vs Ridge       25     0.0081            3 0.0000      0.0000    0.0000           0.0001
+     B, 25% data Avg(Linear+ES, CNN) vs Linear + early stop        5    -0.0068            5 0.0140      0.0625    0.2373           1.0000
+B, default H=336 Avg(Linear+ES, CNN) vs Linear + early stop        5    -0.0002            2 0.7786      0.8125    1.0000           1.0000
+ B, default H=96 Avg(Linear+ES, CNN) vs Linear + early stop        5     0.0006            2 0.5789      0.8125    1.0000           1.0000
+    B, noise 0.5 Avg(Linear+ES, CNN) vs Linear + early stop        5     0.0075            0 0.0002      0.0625    0.0060           1.0000
+    B, noise 1.0 Avg(Linear+ES, CNN) vs Linear + early stop        5     0.0107            0 0.0000      0.0625    0.0011           1.0000
+ B, all settings Avg(Linear+ES, CNN) vs Linear + early stop       25     0.0024            9 0.0870      0.1266    0.9570           1.0000
+A, ablation H=96           no L/H scaling of lambda vs full        5     0.0026            1 0.0646      0.1250    0.8351           1.0000
+A, ablation H=96              residual not detached vs full        5     0.0003            1 0.3404      0.4375    1.0000           1.0000
+A, ablation H=96         random noise, not residual vs full        5     0.0010            2 0.5237      0.6250    1.0000           1.0000
+A, ablation H=96          no instance normalisation vs full        5     0.0155            0 0.0120      0.0625    0.2286           1.0000
+
+BLOCK BOOTSTRAP OVER TEST WINDOWS (H=96, negative = first method better)
+         comparison  H  mean_diff  ci_low  ci_high  p_one_sided
+       Ridge vs OLS 96    -0.0034 -0.0045  -0.0024        0.000
+         RRR vs OLS 96    -0.0012 -0.0016  -0.0008        0.000
+  Root Purge vs OLS 96    -0.0000 -0.0049   0.0057        0.518
+Root Purge vs Ridge 96     0.0034 -0.0011   0.0090        0.078
+21:42:02 done

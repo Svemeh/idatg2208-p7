@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Test MSE of book techniques, Root Purge ($\lambda=0.5$) and forecast averages (Section~\ref{sec:ablation}), mean $\pm$ 95\% CI over 5 seeds. Closed-form models without added noise are deterministic. Best per column in bold.}
+\label{tab:book_results}
+\begin{tabular}{lccccc|ccccc}
+\toprule
+& \multicolumn{5}{c|}{ETTh1} & \multicolumn{5}{c}{ETTh2} \\
+Model & $H$=96 & $H$=336 & noise 0.5 & noise 1.0 & 25\% data & $H$=96 & $H$=336 & noise 0.5 & noise 1.0 & 25\% data \\
+\midrule
+OLS & .375 & .439 & .369$\pm$.001 & .370$\pm$.002 & .409 & .270 & .354 & \textbf{.268$\pm$.001} & \textbf{.273$\pm$.002} & .295 \\
+Ridge & .373 & \textbf{.422} & .369$\pm$.001 & .370$\pm$.002 & .394 & \textbf{.266} & \textbf{.351} & \textbf{.268$\pm$.001} & \textbf{.273$\pm$.002} & .288 \\
+Linear + early stop & .382$\pm$.002 & .447$\pm$.001 & .374$\pm$.001 & .374$\pm$.002 & .410$\pm$.001 & .277$\pm$.003 & .363$\pm$.003 & .274$\pm$.002 & .279$\pm$.002 & .293$\pm$.002 \\
+Root Purge & \textbf{.362$\pm$.001} & .432$\pm$.001 & \textbf{.363$\pm$.001} & \textbf{.368$\pm$.002} & .378$\pm$.001 & .270$\pm$.002 & .361$\pm$.003 & .269$\pm$.002 & .276$\pm$.002 & .286$\pm$.001 \\
+1D CNN & .388$\pm$.003 & .446$\pm$.008 & .388$\pm$.003 & .390$\pm$.006 & .413$\pm$.005 & .298$\pm$.005 & .386$\pm$.002 & .303$\pm$.002 & .314$\pm$.003 & .310$\pm$.007 \\
+\midrule
+Avg(Linear+ES, CNN) & .373$\pm$.001 & .431$\pm$.003 & .372$\pm$.002 & .374$\pm$.003 & .384$\pm$.001 & .277$\pm$.002 & .362$\pm$.003 & .282$\pm$.001 & .290$\pm$.002 & .287$\pm$.004 \\
+Avg(Ridge, CNN) & .370$\pm$.001 & .426$\pm$.002 & .371$\pm$.002 & .373$\pm$.003 & .382$\pm$.001 & .274$\pm$.002 & .359$\pm$.002 & .278$\pm$.001 & .287$\pm$.002 & .287$\pm$.004 \\
+Avg(Root Purge, CNN) & .364$\pm$.001 & .423$\pm$.003 & .367$\pm$.002 & .372$\pm$.004 & \textbf{.375$\pm$.002} & .274$\pm$.003 & .362$\pm$.003 & .279$\pm$.001 & .288$\pm$.001 & \textbf{.283$\pm$.004} \\
+\bottomrule
+\end{tabular}
+\end{table}

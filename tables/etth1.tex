@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Test MSE and MAE on ETTh1 ($L=720$). Gradient-trained models: mean $\pm$ 95\% CI over 5 seeds; closed-form models are deterministic. Rank and $\lambda$ chosen on validation, $\lambda$ from the paper's grid $\{0.125, 0.25, 0.5\}$ or a wider grid that adds $\{1, 2, 4\}$. Paper numbers from \citet{wang2026rootpurge}, Table~1. Values chosen on validation: paper grid: $\lambda$=0.5 ($H$=96), 0.5 ($H$=336); wide grid: $\lambda$=2 ($H$=96), 4 ($H$=336).}
+\label{tab:etth1}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{$H=96$} & \multicolumn{2}{c}{$H=336$} & \multicolumn{2}{c}{Paper (MSE)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & MSE & MAE & MSE & MAE & 96 & 336 \\
+\midrule
+OLS & 0.375 & 0.398 & 0.439 & 0.437 & -- & -- \\
+RRR (rank 12/6) & 0.367 & 0.395 & 0.441 & 0.442 & 0.367 & 0.430 \\
+GD-linear ($\lambda=0$) & 0.378$\pm$0.002 & 0.401$\pm$0.001 & 0.442$\pm$0.003 & 0.440$\pm$0.002 & -- & -- \\
+Root Purge, paper grid & 0.362$\pm$0.001 & 0.393$\pm$0.001 & \textbf{0.432$\pm$0.001} & 0.434$\pm$0.001 & 0.359 & 0.423 \\
+Root Purge, wide grid & \textbf{0.354$\pm$0.001} & 0.390$\pm$0.001 & 0.433$\pm$0.001 & 0.437$\pm$0.001 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,99 @@
+20:24:24 ETTh1 96 OLS coverage static 0.941, adaptive 0.889 (nominal 0.9)
+20:24:24 ETTh1 96 RRR coverage static 0.941, adaptive 0.890 (nominal 0.9)
+20:24:24 ETTh1 96 Root Purge coverage static 0.942, adaptive 0.889 (nominal 0.9)
+20:25:52 ETTh1 336 OLS coverage static 0.949, adaptive 0.892 (nominal 0.9)
+20:25:52 ETTh1 336 RRR coverage static 0.948, adaptive 0.897 (nominal 0.9)
+20:25:53 ETTh1 336 Root Purge coverage static 0.951, adaptive 0.896 (nominal 0.9)
+
+   H      model interval  coverage  coverage_most_shifted_quarter  width  val_mse  test_mse
+ 96        OLS   static     0.941                          0.902  2.509    0.687     0.375
+ 96        OLS adaptive     0.889                          0.864  1.823    0.687     0.375
+ 96        RRR   static     0.941                          0.901  2.493    0.678     0.367
+ 96        RRR adaptive     0.890                          0.863  1.809    0.678     0.367
+ 96 Root Purge   static     0.942                          0.900  2.471    0.662     0.362
+ 96 Root Purge adaptive     0.889                          0.859  1.793    0.662     0.362
+336        OLS   static     0.949                          0.933  3.589    1.217     0.439
+336        OLS adaptive     0.892                          0.882  2.227    1.217     0.439
+336        RRR   static     0.948                          0.932  3.571    1.198     0.441
+336        RRR adaptive     0.897                          0.887  2.256    1.198     0.441
+336 Root Purge   static     0.951                          0.933  3.496    1.147     0.433
+336 Root Purge adaptive     0.896                          0.882  2.208    1.147     0.433
+
+              coverage                      mse                  
+model             OLS    RRR Root Purge    OLS    RRR Root Purge
+H   quartile                                                    
+96  1           0.966  0.967      0.967  0.261  0.255      0.250
+    2           0.954  0.955      0.956  0.283  0.278      0.271
+    3           0.941  0.942      0.943  0.400  0.390      0.382
+    4           0.902  0.901      0.900  0.555  0.545      0.545
+336 1           0.959  0.960      0.964  0.317  0.314      0.309
+    2           0.963  0.964      0.966  0.332  0.334      0.325
+    3           0.940  0.936      0.942  0.479  0.486      0.474
+    4           0.933  0.932      0.933  0.631  0.630      0.624
+20:26:52 ETTh2 96 OLS coverage static 0.860, adaptive 0.852 (nominal 0.9)
+20:26:52 ETTh2 96 RRR coverage static 0.859, adaptive 0.851 (nominal 0.9)
+20:26:52 ETTh2 96 Root Purge coverage static 0.861, adaptive 0.851 (nominal 0.9)
+20:28:21 ETTh2 336 OLS coverage static 0.865, adaptive 0.815 (nominal 0.9)
+20:28:21 ETTh2 336 RRR coverage static 0.865, adaptive 0.814 (nominal 0.9)
+20:28:22 ETTh2 336 Root Purge coverage static 0.863, adaptive 0.816 (nominal 0.9)
+
+   H      model interval  coverage  coverage_most_shifted_quarter  width  val_mse  test_mse
+ 96        OLS   static     0.860                          0.734  1.338    0.209     0.270
+ 96        OLS adaptive     0.852                          0.753  1.307    0.209     0.270
+ 96        RRR   static     0.859                          0.733  1.332    0.207     0.269
+ 96        RRR adaptive     0.851                          0.751  1.300    0.207     0.269
+ 96 Root Purge   static     0.861                          0.741  1.321    0.203     0.270
+ 96 Root Purge adaptive     0.851                          0.755  1.300    0.203     0.270
+336        OLS   static     0.865                          0.796  1.785    0.372     0.354
+336        OLS adaptive     0.815                          0.748  1.540    0.372     0.354
+336        RRR   static     0.865                          0.796  1.781    0.370     0.352
+336        RRR adaptive     0.814                          0.748  1.532    0.370     0.352
+336 Root Purge   static     0.863                          0.795  1.778    0.369     0.359
+336 Root Purge adaptive     0.816                          0.753  1.536    0.369     0.359
+
+              coverage                      mse                  
+model             OLS    RRR Root Purge    OLS    RRR Root Purge
+H   quartile                                                    
+96  1           0.940  0.940      0.938  0.080  0.079      0.083
+    2           0.901  0.900      0.899  0.144  0.143      0.146
+    3           0.866  0.865      0.864  0.235  0.234      0.239
+    4           0.734  0.733      0.741  0.619  0.618      0.611
+336 1           0.920  0.920      0.918  0.181  0.179      0.184
+    2           0.890  0.890      0.887  0.238  0.236      0.245
+    3           0.854  0.853      0.852  0.331  0.329      0.338
+    4           0.796  0.796      0.795  0.666  0.664      0.670
+20:29:20 sigma=0.5 seed=2021 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.577)}
+20:30:14 sigma=0.5 seed=2022 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.567)}
+20:31:13 sigma=0.5 seed=2023 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.567)}
+20:32:11 sigma=0.5 seed=2024 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.577)}
+20:33:12 sigma=0.5 seed=2025 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.586)}
+20:34:12 sigma=1.0 seed=2021 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.288)}
+20:35:11 sigma=1.0 seed=2022 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.289)}
+20:36:09 sigma=1.0 seed=2023 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.287)}
+20:37:21 sigma=1.0 seed=2024 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.296)}
+20:38:30 sigma=1.0 seed=2025 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.29)}
+20:39:32 sigma=2.0 seed=2021 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+20:40:39 sigma=2.0 seed=2022 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.108)}
+20:41:46 sigma=2.0 seed=2023 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.105)}
+20:42:52 sigma=2.0 seed=2024 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+20:43:59 sigma=2.0 seed=2025 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.912), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+
+  sigma condition      model   mean     ci  gain_vs_OLS_%
+   0.5      same        OLS 0.3580 0.0000         0.0000
+   0.5      same        RRR 0.3540 0.0000         1.1211
+   0.5      same Root Purge 0.3577 0.0001         0.0851
+   0.5   shifted        OLS 1.5427 0.0000         0.0000
+   0.5   shifted        RRR 1.5271 0.0000         1.0094
+   0.5   shifted Root Purge 1.5747 0.0099        -2.0722
+   1.0      same        OLS 0.6989 0.0000         0.0000
+   1.0      same        RRR 0.6911 0.0000         1.1204
+   1.0      same Root Purge 0.6980 0.0002         0.1353
+   1.0   shifted        OLS 1.2801 0.0000         0.0000
+   1.0   shifted        RRR 1.2669 0.0000         1.0326
+   1.0   shifted Root Purge 1.2902 0.0046        -0.7901
+   2.0      same        OLS 0.9143 0.0000         0.0000
+   2.0      same        RRR 0.9041 0.0000         1.1201
+   2.0      same Root Purge 0.9126 0.0003         0.1815
+   2.0   shifted        OLS 1.1053 0.0000         0.0000
+   2.0   shifted        RRR 1.0934 0.0000         1.0731
+   2.0   shifted Root Purge 1.1062 0.0016        -0.0781

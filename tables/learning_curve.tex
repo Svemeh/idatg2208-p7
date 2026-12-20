@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Learning curve: test MSE at $H=96$ when only the last part of the training period is used (mean $\pm$ 95\% CI over 5 seeds; Root Purge $\lambda=0.5$; ridge $\alpha$ chosen on validation). Best per column in bold.}
+\label{tab:learning_curve}
+\begin{tabular}{lccccc}
+\toprule
+Fraction of training data & 10\% & 25\% & 50\% & 75\% & 100\% \\
+\midrule
+\multicolumn{6}{l}{\textit{ETTh1}} \\
+OLS & .700 & .409 & .381 & .378 & .375 \\
+Ridge & \textbf{.427} & .394 & .379 & .376 & .373 \\
+RRR & .503 & .399 & .375 & .370 & .367 \\
+GD-linear & .534$\pm$.003 & .410$\pm$.001 & .384$\pm$.001 & .381$\pm$.001 & .378$\pm$.002 \\
+Root Purge & .519$\pm$.002 & \textbf{.378$\pm$.001} & \textbf{.361$\pm$.001} & \textbf{.362$\pm$.001} & \textbf{.362$\pm$.001} \\
+\midrule
+\multicolumn{6}{l}{\textit{ETTh2}} \\
+OLS & 1.111 & .295 & .276 & .273 & .270 \\
+Ridge & \textbf{.329} & .288 & \textbf{.269} & \textbf{.268} & \textbf{.266} \\
+RRR & 1.009 & .292 & .273 & .271 & .269 \\
+GD-linear & .429$\pm$.004 & .294$\pm$.002 & .278$\pm$.002 & .276$\pm$.001 & .274$\pm$.001 \\
+Root Purge & .382$\pm$.001 & \textbf{.286$\pm$.001} & .273$\pm$.001 & .271$\pm$.001 & .270$\pm$.002 \\
+\bottomrule
+\end{tabular}
+\end{table}

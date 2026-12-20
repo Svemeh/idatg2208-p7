@@ -1,0 +1,68 @@
+22:00:30 sigma=0.5 frac=1.0 seed=2021 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.577)}
+22:00:44 sigma=0.5 frac=1.0 seed=2022 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.567)}
+22:00:57 sigma=0.5 frac=1.0 seed=2023 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.567)}
+22:01:10 sigma=0.5 frac=1.0 seed=2024 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.577)}
+22:01:23 sigma=0.5 frac=1.0 seed=2025 {'same OLS': np.float64(0.358), 'same RRR': np.float64(0.354), 'same Root Purge': np.float32(0.358), 'shifted OLS': np.float64(1.543), 'shifted RRR': np.float64(1.527), 'shifted Root Purge': np.float32(1.586)}
+22:01:37 sigma=0.5 frac=0.25 seed=2021 {'same OLS': np.float64(0.38), 'same RRR': np.float64(0.357), 'same Root Purge': np.float32(0.368), 'shifted OLS': np.float64(1.396), 'shifted RRR': np.float64(1.437), 'shifted Root Purge': np.float32(1.484)}
+22:01:50 sigma=0.5 frac=0.25 seed=2022 {'same OLS': np.float64(0.38), 'same RRR': np.float64(0.357), 'same Root Purge': np.float32(0.368), 'shifted OLS': np.float64(1.396), 'shifted RRR': np.float64(1.437), 'shifted Root Purge': np.float32(1.486)}
+22:02:02 sigma=0.5 frac=0.25 seed=2023 {'same OLS': np.float64(0.38), 'same RRR': np.float64(0.357), 'same Root Purge': np.float32(0.368), 'shifted OLS': np.float64(1.396), 'shifted RRR': np.float64(1.437), 'shifted Root Purge': np.float32(1.477)}
+22:02:14 sigma=0.5 frac=0.25 seed=2024 {'same OLS': np.float64(0.38), 'same RRR': np.float64(0.357), 'same Root Purge': np.float32(0.368), 'shifted OLS': np.float64(1.396), 'shifted RRR': np.float64(1.437), 'shifted Root Purge': np.float32(1.488)}
+22:02:26 sigma=0.5 frac=0.25 seed=2025 {'same OLS': np.float64(0.38), 'same RRR': np.float64(0.357), 'same Root Purge': np.float32(0.368), 'shifted OLS': np.float64(1.396), 'shifted RRR': np.float64(1.437), 'shifted Root Purge': np.float32(1.474)}
+22:02:39 sigma=1.0 frac=1.0 seed=2021 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.288)}
+22:02:51 sigma=1.0 frac=1.0 seed=2022 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.289)}
+22:03:04 sigma=1.0 frac=1.0 seed=2023 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.287)}
+22:03:17 sigma=1.0 frac=1.0 seed=2024 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.296)}
+22:03:31 sigma=1.0 frac=1.0 seed=2025 {'same OLS': np.float64(0.699), 'same RRR': np.float64(0.691), 'same Root Purge': np.float32(0.698), 'shifted OLS': np.float64(1.28), 'shifted RRR': np.float64(1.267), 'shifted Root Purge': np.float32(1.29)}
+22:03:42 sigma=1.0 frac=0.25 seed=2021 {'same OLS': np.float64(0.742), 'same RRR': np.float64(0.698), 'same Root Purge': np.float32(0.719), 'shifted OLS': np.float64(1.238), 'shifted RRR': np.float64(1.224), 'shifted Root Purge': np.float32(1.257)}
+22:03:54 sigma=1.0 frac=0.25 seed=2022 {'same OLS': np.float64(0.742), 'same RRR': np.float64(0.698), 'same Root Purge': np.float32(0.719), 'shifted OLS': np.float64(1.238), 'shifted RRR': np.float64(1.224), 'shifted Root Purge': np.float32(1.258)}
+22:04:06 sigma=1.0 frac=0.25 seed=2023 {'same OLS': np.float64(0.742), 'same RRR': np.float64(0.698), 'same Root Purge': np.float32(0.719), 'shifted OLS': np.float64(1.238), 'shifted RRR': np.float64(1.224), 'shifted Root Purge': np.float32(1.264)}
+22:04:18 sigma=1.0 frac=0.25 seed=2024 {'same OLS': np.float64(0.742), 'same RRR': np.float64(0.698), 'same Root Purge': np.float32(0.719), 'shifted OLS': np.float64(1.238), 'shifted RRR': np.float64(1.224), 'shifted Root Purge': np.float32(1.264)}
+22:04:31 sigma=1.0 frac=0.25 seed=2025 {'same OLS': np.float64(0.742), 'same RRR': np.float64(0.698), 'same Root Purge': np.float32(0.719), 'shifted OLS': np.float64(1.238), 'shifted RRR': np.float64(1.224), 'shifted Root Purge': np.float32(1.255)}
+22:04:45 sigma=2.0 frac=1.0 seed=2021 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+22:04:59 sigma=2.0 frac=1.0 seed=2022 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.108)}
+22:05:12 sigma=2.0 frac=1.0 seed=2023 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.105)}
+22:05:25 sigma=2.0 frac=1.0 seed=2024 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.913), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+22:05:42 sigma=2.0 frac=1.0 seed=2025 {'same OLS': np.float64(0.914), 'same RRR': np.float64(0.904), 'same Root Purge': np.float32(0.912), 'shifted OLS': np.float64(1.105), 'shifted RRR': np.float64(1.093), 'shifted Root Purge': np.float32(1.106)}
+22:05:56 sigma=2.0 frac=0.25 seed=2021 {'same OLS': np.float64(0.972), 'same RRR': np.float64(0.915), 'same Root Purge': np.float32(0.94), 'shifted OLS': np.float64(1.132), 'shifted RRR': np.float64(1.079), 'shifted Root Purge': np.float32(1.112)}
+22:06:09 sigma=2.0 frac=0.25 seed=2022 {'same OLS': np.float64(0.972), 'same RRR': np.float64(0.915), 'same Root Purge': np.float32(0.941), 'shifted OLS': np.float64(1.132), 'shifted RRR': np.float64(1.079), 'shifted Root Purge': np.float32(1.114)}
+22:06:23 sigma=2.0 frac=0.25 seed=2023 {'same OLS': np.float64(0.972), 'same RRR': np.float64(0.915), 'same Root Purge': np.float32(0.941), 'shifted OLS': np.float64(1.132), 'shifted RRR': np.float64(1.079), 'shifted Root Purge': np.float32(1.113)}
+22:06:35 sigma=2.0 frac=0.25 seed=2024 {'same OLS': np.float64(0.972), 'same RRR': np.float64(0.915), 'same Root Purge': np.float32(0.941), 'shifted OLS': np.float64(1.132), 'shifted RRR': np.float64(1.079), 'shifted Root Purge': np.float32(1.116)}
+22:06:47 sigma=2.0 frac=0.25 seed=2025 {'same OLS': np.float64(0.972), 'same RRR': np.float64(0.915), 'same Root Purge': np.float32(0.941), 'shifted OLS': np.float64(1.132), 'shifted RRR': np.float64(1.079), 'shifted Root Purge': np.float32(1.114)}
+
+  frac  sigma condition      model   mean     ci  gain_vs_OLS_%
+ 0.25    0.5      same        OLS 0.3801 0.0000         0.0000
+ 0.25    0.5      same        RRR 0.3575 0.0000         5.9513
+ 0.25    0.5      same Root Purge 0.3683 0.0001         3.0962
+ 0.25    0.5   shifted        OLS 1.3959 0.0000         0.0000
+ 0.25    0.5   shifted        RRR 1.4366 0.0000        -2.9169
+ 0.25    0.5   shifted Root Purge 1.4819 0.0076        -6.1618
+ 0.25    1.0      same        OLS 0.7423 0.0000         0.0000
+ 0.25    1.0      same        RRR 0.6981 0.0000         5.9541
+ 0.25    1.0      same Root Purge 0.7189 0.0001         3.1424
+ 0.25    1.0   shifted        OLS 1.2377 0.0000         0.0000
+ 0.25    1.0   shifted        RRR 1.2235 0.0000         1.1428
+ 0.25    1.0   shifted Root Purge 1.2595 0.0051        -1.7665
+ 0.25    2.0      same        OLS 0.9716 0.0000         0.0000
+ 0.25    2.0      same        RRR 0.9145 0.0000         5.8734
+ 0.25    2.0      same Root Purge 0.9408 0.0003         3.1674
+ 0.25    2.0   shifted        OLS 1.1318 0.0000         0.0000
+ 0.25    2.0   shifted        RRR 1.0787 0.0000         4.6914
+ 0.25    2.0   shifted Root Purge 1.1137 0.0016         1.5945
+ 1.00    0.5      same        OLS 0.3580 0.0000         0.0000
+ 1.00    0.5      same        RRR 0.3540 0.0000         1.1211
+ 1.00    0.5      same Root Purge 0.3577 0.0001         0.0851
+ 1.00    0.5   shifted        OLS 1.5427 0.0000         0.0000
+ 1.00    0.5   shifted        RRR 1.5271 0.0000         1.0094
+ 1.00    0.5   shifted Root Purge 1.5747 0.0099        -2.0722
+ 1.00    1.0      same        OLS 0.6989 0.0000         0.0000
+ 1.00    1.0      same        RRR 0.6911 0.0000         1.1204
+ 1.00    1.0      same Root Purge 0.6980 0.0002         0.1353
+ 1.00    1.0   shifted        OLS 1.2801 0.0000         0.0000
+ 1.00    1.0   shifted        RRR 1.2669 0.0000         1.0326
+ 1.00    1.0   shifted Root Purge 1.2902 0.0046        -0.7901
+ 1.00    2.0      same        OLS 0.9143 0.0000         0.0000
+ 1.00    2.0      same        RRR 0.9041 0.0000         1.1201
+ 1.00    2.0      same Root Purge 0.9126 0.0003         0.1815
+ 1.00    2.0   shifted        OLS 1.1053 0.0000         0.0000
+ 1.00    2.0   shifted        RRR 1.0934 0.0000         1.0731
+ 1.00    2.0   shifted Root Purge 1.1062 0.0016        -0.0781
